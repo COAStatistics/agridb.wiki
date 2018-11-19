@@ -20,7 +20,7 @@ name|稱謂
 稱謂:戶長  
 http://-----api-url-----/?name=戶長  
 
-# member API  
+# Member API  
 
 欄位名稱|中文對照
 -------|---------
